@@ -35,8 +35,7 @@ func (l *Layer) activate(x *mat.Dense) {
 	// a = f(z)
 	l.z = new(mat.Dense)
 	l.a = new(mat.Dense)
-	// l.z.Mul(x, l.w)
-	l.z = MatMul(false, false, x, l.w, false)
+	l.z.Mul(x, l.w)
 	l.z.Apply(func(i, j int, v float64) float64 {
 		return v + l.b.At(0, j)
 	}, l.z)

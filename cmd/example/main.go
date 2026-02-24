@@ -11,7 +11,6 @@ import (
 var rng = rand.New(rand.NewSource(42))
 
 func main() {
-
 	// 1. Define XOR Data
 	inputs := mat.NewDense(4, 2, []float64{
 		0, 0,
